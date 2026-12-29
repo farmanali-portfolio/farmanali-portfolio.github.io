@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Farman Ali portfolio</title>
+<meta name="description" content="Farman Ali, graphic designer, video editor and motion graphics artist in Ahmedabad: Amazon listings, A+ pages, branding, packaging, web, app and video work.">
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(fonts/p400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(fonts/p500.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:600;font-display:swap;src:url(fonts/p600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(fonts/p700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:800;font-display:swap;src:url(fonts/p800.woff2) format("woff2")}
+:root{--mk:url(img2/furat-mark.webp)}
+:root{color-scheme:dark;--bg:#0a0b08;--up:#141611;--line:#2c3024;--ink:#f6f8ef;--mute:#a9ae9c;--hot:#bafd00;--on:#0a0b08;--g:max(4.5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Poppins,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}a{color:inherit}ul{list-style:none;margin:0;padding:0}p,h1,h2,h3{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+section{padding:clamp(64px,8vw,130px) var(--g)}
+h2{font-size:clamp(40px,6.6vw,104px);font-weight:700;line-height:1;letter-spacing:-.045em;text-wrap:balance}
+h3{font-size:clamp(21px,2.1vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.hd{display:flex;flex-wrap:wrap;gap:16px 48px;align-items:end;justify-content:space-between;margin-bottom:clamp(32px,4.5vw,68px)}
+.hd p{max-width:40ch;color:var(--mute);font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--hot);color:var(--on);font-weight:600;text-decoration:none;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}.btn.k{background:var(--on);color:var(--ink)}.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.tag{display:inline-block;font-size:13px;line-height:1.3;padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:var(--mute);margin-top:12px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.z{display:block;overflow:hidden;border-radius:clamp(8px,1vw,14px);background:#1b1e16;cursor:zoom-in;width:100%}.z img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+@media(hover:hover){.z:hover img{transform:scale(1.06)}}
+.js .rv{opacity:0;transform:translateY(46px)}.js .rv.in{opacity:1;transform:none;transition:opacity .7s,transform .9s cubic-bezier(.16,.84,.3,1);transition-delay:calc(var(--i,0)*70ms)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.n1{display:flex;align-items:center;gap:14px;height:60px;padding:0 var(--g)}.n1 b{margin-right:auto;font-weight:700;font-size:20px;letter-spacing:-.03em}.n1 a{text-decoration:none}.n1 .btn{min-height:44px;padding:0 20px}
+.n2{display:flex;gap:4px;overflow-x:auto;padding:0 calc(var(--g) - 12px);scrollbar-width:none}.n2 a{flex:none;padding:0 12px;line-height:44px;font-size:14px;color:var(--mute);text-decoration:none}.n2 a:hover{color:var(--ink)}.n2 a.on{color:var(--hot);box-shadow:inset 0 -3px var(--hot)}
+#pb{position:absolute;left:0;bottom:-2px;height:3px;width:100%;background:var(--hot);transform:scaleX(0);transform-origin:0 0}
+</style>
+<nav><div class="n1"><b><a href="#top">Farman Ali</a></b><a class="btn" href="https://wa.me/919054970429?text=Hi%20Farman%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20work." target="_blank" rel="noopener">Hire me</a></div>
+<div class="n2" id="n2"><a href="#about">Profile</a><a href="#logos">Logos</a><a href="#brand">Brand identity</a><a href="#social">Social media</a><a href="#listings">Amazon listings</a><a href="#ai">Amazon AI listings</a><a href="#aplus">Amazon A+</a><a href="#product">Product design</a><a href="#pack">Packaging</a><a href="#app">App design</a><a href="#web">Web design</a><a href="#aivideo">AI video</a><a href="#video">Motion graphics</a></div><i id="pb"></i></nav>
+
+<style>
+.hero{position:relative;height:clamp(560px,calc(100svh - 106px),900px);overflow:hidden;padding:0}
+.wall{position:absolute;inset:-20% -4% -20% 34%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;transform:rotate(-9deg)}
+.col{display:flex;flex-direction:column;gap:16px;animation:up 60s linear infinite}.col:nth-child(2){animation-direction:reverse;animation-duration:74s}.col:nth-child(3){animation-duration:52s}
+.col img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#1b1e16}
+@keyframes up{to{transform:translateY(calc(-50% - 8px))}}
+.slab{position:absolute;left:0;bottom:0;top:0;width:min(60%,900px);background:var(--hot);color:var(--on);padding:clamp(28px,4vw,60px) 0 clamp(28px,4vw,56px) var(--g);clip-path:polygon(0 0,82% 0,100% 100%,0 100%);display:flex;flex-direction:column;justify-content:flex-end}
+.slab h1{font-size:clamp(72px,11.6vw,184px);font-weight:800;line-height:.86;letter-spacing:-.05em;margin-left:-.05em}
+.slab h1 span{display:block;overflow:hidden;padding:.06em .08em .1em .04em;margin-bottom:-.12em}.slab h1 i{display:block;font-style:normal;animation:rise 1s cubic-bezier(.16,.84,.3,1) both}.slab h1 span+span i{animation-delay:.12s}
+@keyframes rise{from{transform:translateY(110%)}}
+.slab p{font-size:clamp(17px,1.65vw,24px);font-weight:500;line-height:1.35;max-width:23ch;margin:clamp(18px,2.4vw,34px) 0 24px}.acts{display:flex;flex-wrap:wrap;gap:10px}
+.mq{background:var(--on);border-block:1px solid var(--line);overflow:hidden;padding:18px 0}.mq div{display:flex;width:max-content;animation:lf 38s linear infinite}.mq span{font-size:clamp(20px,2.4vw,34px);font-weight:600;letter-spacing:-.03em;white-space:nowrap;padding-right:28px}.mq span:nth-child(even){color:var(--hot)}
+@keyframes lf{to{transform:translateX(-50%)}}
+@media(max-width:760px){.hero{height:auto;min-height:calc(100svh - 106px);display:flex;align-items:flex-end}.wall{inset:-12% -16% 36% -16%;gap:10px}.col{gap:10px}.slab{position:relative;width:100%;padding:52px var(--g) 28px;clip-path:polygon(0 0,100% 36px,100% 100%,0 100%)}.slab h1{font-size:22.5vw}}
+</style>
+<header class="hero" id="top"><div class="wall" id="wall" aria-hidden="true"></div>
+<div class="slab"><h1><span><i>Farman</i></span><span><i>Ali</i></span></h1><p>Graphic designer, video editor and motion graphics artist in Ahmedabad.</p><div class="acts"><a class="btn k" href="#logos">See my work</a><a class="btn o" href="https://wa.me/919054970429?text=Hi%20Farman%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20work." target="_blank" rel="noopener">WhatsApp me</a></div></div></header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,100px);align-items:center}
+.ph{position:relative;border-radius:50%;aspect-ratio:1;background:var(--hot);padding:12px}.ph img{width:100%;border-radius:50%}
+.ab h2{font-size:clamp(34px,4.6vw,72px)}.ls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(28px,3.4vw,48px)}.ls h3{font-size:16px;color:var(--hot);letter-spacing:0;margin-bottom:8px}.ls li{padding:3px 0;font-size:15px}.ls small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:1000px){.ls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ph{max-width:220px}}
+</style>
+<section id="about"><div class="ab"><div class="ph rv"><img data-s="img/farman.webp" alt="Portrait of Farman Ali"></div>
+<div class="rv"><h2>I turn ideas into visuals that get noticed</h2><div class="ls">
+<div><h3>Experience</h3><ul><li>Cimcon Software India</li><li>Mishkon International</li><li>Freelance designer</li></ul></div>
+<div><h3>Tools</h3><ul><li>Photoshop, Illustrator</li><li>After Effects, Premiere Pro</li><li>CorelDRAW, Figma</li></ul></div>
+<div><h3>Education</h3><ul><li>Bachelor of Arts<small>Hemchandracharya North Gujarat University</small></li></ul></div>
+<div><h3>Languages</h3><ul><li>English, Hindi, Gujarati</li></ul></div></div></div></div></section>
+
+<style>
+.lo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(8px,1vw,14px)}.lo.gr .z{aspect-ratio:auto;height:clamp(200px,30vw,460px)}.lo .z:first-child{grid-column:span 5;background:#fff}.lo .z:nth-child(2){grid-column:span 7}.lo.gr .z:nth-child(3){grid-column:1/-1;background:#e5d5d6;height:clamp(200px,26vw,400px)}.lo .z:nth-child(3) img{object-fit:contain;padding:0 10%}
+@media(max-width:760px){.lo .z:nth-child(n){grid-column:1/-1}.lo .z:first-child img{object-fit:contain}}
+</style>
+<section id="logos"><div class="hd rv"><h2>Logo design</h2><p>Three marks for three businesses.</p></div><div class="lo gr" id="lo"></div></section>
+
+<style>
+.jr.gr{display:flex;margin-top:clamp(8px,1vw,14px)}.jr.gr .z{flex:var(--r) 1 0;aspect-ratio:var(--r);background:#fff}@media(max-width:760px){.jr.gr{flex-wrap:wrap}.jr.gr .z{flex:1 1 100%}.jr.pr.gr .z:nth-child(n+2){flex:1 1 40%}}
+.by{color:var(--mute);font-size:14px}
+.fu{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(150px,20vw,300px);gap:clamp(8px,1vw,14px)}.fu>div{border-radius:14px;overflow:hidden;display:grid;place-items:center;position:relative}
+.fu .a{grid-column:span 5;grid-row:span 2;background:#fff}.fu .a img{width:72%}.fu .b{grid-column:span 4;background:#01146d}.fu .b img{position:absolute;height:62%;top:19%}.fu .c{grid-column:span 3;background:#529cff}.fu .c img{position:absolute;height:66%;top:17%}
+.fu .d{grid-column:span 3;background:#eaf3ff}.pt{position:absolute;inset:-40%;background:#529cff;-webkit-mask:var(--mk) 0 0/96px auto;mask:var(--mk) 0 0/96px auto;rotate:14deg;animation:pt 14s linear infinite}@keyframes pt{to{-webkit-mask-position:0 164px;mask-position:0 164px}}
+.fu .e{grid-column:span 4;grid-template-columns:repeat(4,minmax(0,1fr));place-items:stretch}.fu .e span{display:flex;align-items:end;padding:10px 6px 12px 10px;font-size:13px;font-weight:600}
+.lg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1vw,14px);margin-top:clamp(8px,1vw,14px)}.lg .z{height:clamp(190px,28vw,420px)}.lg .z+.z{background:#e5d5d6}.lg .z+.z img{object-fit:contain;padding:0 8%}
+@media(max-width:760px){.fu{grid-auto-rows:170px}.fu .a,.fu .d,.fu .e{grid-column:1/-1}.fu .b,.fu .c{grid-column:span 6}.fu .e{grid-row:auto}.lg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="brand" style="background:var(--up)"><div class="hd rv"><h2>Brand identity</h2><p>Furat from symbol to signboard, and stationery for R.G. Shoes.</p></div>
+<div class="fu rv"><div class="a"><img data-s="img/furat.webp" alt="Furat logo"></div><div class="b"><img data-s="img/furat-mark.webp" alt="Furat symbol, white on navy"></div><div class="c"><img data-s="img/furat-w.webp" alt="Furat logo, white on blue"></div><div class="d"><span class="pt"></span></div><div class="e"><span style="background:#529cff;color:#01146d">#529CFF</span><span style="background:#01146d;color:#fff">#01146D</span><span style="background:#fff;color:#01146d">#FFFFFF</span><span style="background:#eaf3ff;color:#01146d">#EAF3FF</span></div></div><div class="jr gr" id="bi"></div><div class="jr gr" id="bi2"></div></section>
+
+<style>
+#social{background:var(--hot);color:var(--on);overflow:hidden;}#social .hd p{color:#2c3608}
+.sg{position:relative;display:grid;place-items:center;min-height:min(900px,calc(100svh - 106px));perspective:1600px}
+.phone{position:relative;z-index:2;width:min(400px,84vw,calc((100svh - 170px)/2.07));aspect-ratio:9/18.6;border-radius:58px;background:#050505;padding:11px;box-shadow:0 0 0 2px #34372d,0 50px 90px -30px rgba(20,30,0,.75);animation:fl 7s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:rotateY(-9deg) rotateX(3deg) rotateZ(-2deg) translateY(10px)}50%{transform:rotateY(9deg) rotateX(-2deg) rotateZ(2deg) translateY(-16px)}}
+.scr{position:relative;height:100%;border-radius:48px;overflow:hidden;background:#0a0e13;display:flex;flex-direction:column}.scr>img{width:100%;position:relative;z-index:2}.scr>img:first-child{padding-top:20px;background:#0a0e13}
+.feed{flex:1;overflow:hidden;position:relative}.feed img{width:100%;animation:sc 26s ease-in-out infinite alternate}
+@keyframes sc{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-100% + var(--fh,560px)))}}
+.scr:before{content:"";position:absolute;z-index:3;top:11px;left:50%;width:30%;height:25px;margin-left:-15%;border-radius:20px;background:#000}
+.fp{position:absolute;width:clamp(150px,17vw,250px);border-radius:14px;overflow:hidden;box-shadow:0 26px 50px -22px rgba(20,30,0,.7);animation:bob 8s ease-in-out infinite alternate}.fp img{width:100%}
+@keyframes bob{from{translate:0 -14px}to{translate:0 18px}}
+.f1{left:1%;top:3%;rotate:-7deg}.f2{left:17%;top:36%;rotate:5deg;animation-delay:-3s}.f3{left:2%;bottom:0;rotate:-3deg;animation-delay:-5s}.f4{right:1%;top:0;rotate:6deg;animation-delay:-2s}.f5{right:17%;top:35%;rotate:-5deg;animation-delay:-6s}.f6{right:2%;bottom:1%;rotate:4deg;animation-delay:-4s}
+.pg{display:grid;gap:clamp(8px,1vw,14px);margin-top:clamp(48px,6vw,90px)}.pg .d{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden}.pg .d .z{border-radius:0}.pg .t{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:inherit}.pg .t .z{aspect-ratio:1}
+.pg .t{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.fp{width:23vw}.f2,.f5{display:none}}
+@media(max-width:760px){.sg{min-height:0;padding:10px 0 40px}.fp{width:32vw;opacity:1}.f1{left:-14vw}.f4{right:-14vw}.f3{left:-14vw}.f6{right:-14vw}.phone{width:min(330px,76vw,calc((100svh - 150px)/2.07));border-radius:46px}.scr{border-radius:36px}.pg .d{grid-template-columns:repeat(2,minmax(0,1fr))}.pg .d .z:first-child{grid-column:1/-1}}
+.bk{perspective:2800px;touch-action:pan-y;cursor:pointer;user-select:none;padding:6px 0 26px}.bk.one{overflow:hidden}
+.bs{position:relative;width:100%;max-width:1320px;margin:0 auto;aspect-ratio:3000/1159;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.45,.05,.2,1)}.bk.one .bs{aspect-ratio:1500/1159}
+.lf{position:absolute;left:50%;top:0;width:50%;height:100%;transform-origin:0 50%;transform-style:preserve-3d;transform:translateZ(var(--z)) rotateY(0deg);transition:transform .95s cubic-bezier(.45,.05,.2,1)}.bk.one .lf{left:0;width:100%}.lf.f{transform:translateZ(var(--z)) rotateY(-180deg)}
+.lf>div{position:absolute;inset:0;overflow:hidden;background:#fff;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:0 8px 8px 0;box-shadow:0 18px 36px -20px rgba(20,30,0,.75)}.lf>div+div{transform:rotateY(180deg);border-radius:8px 0 0 8px}.lf img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.lf>div:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(0,0,0,.06) 5%,transparent 13%)}.lf>div+div:after{background:linear-gradient(270deg,rgba(0,0,0,.3),rgba(0,0,0,.06) 5%,transparent 13%)}
+.bc{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:center;font-weight:600}.bc span{min-width:9.5em;text-align:center}.bc .btn:disabled{opacity:.35;cursor:default;transform:none}
+.sb{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;align-items:baseline;margin:clamp(44px,5vw,80px) 0 18px}.po{grid-template-columns:repeat(6,minmax(0,1fr))}.po .z:nth-child(-n+2){grid-column:span 2;grid-row:span 2}
+@media(max-width:760px){.po{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.po .z{min-height:0}@media(max-width:760px){.po .z:nth-child(2){grid-column:auto;grid-row:auto}.po .z:last-child{grid-column:auto}}
+</style>
+<section id="social"><div class="hd rv"><h2>Social media and print</h2><p>The Mishkon Research Labs Instagram grid: health tips and festival posts, colour-matched row by row.</p></div>
+<div class="sg"><div id="fps" aria-hidden="true"></div><div class="phone" id="phone"><div class="scr"><img data-s="img/igtop.webp" alt="Mishkon Research Labs Instagram page"><div class="feed" id="feed"><img data-s="img/iggrid.webp" alt="Instagram grid of 21 posts in matching colour rows"></div><img data-s="img/ignav.webp" alt=""></div></div></div>
+<div class="pg"><div class="d gr" id="derma" style="gap:0"></div><div class="t gr" id="soc"></div></div>
+<div class="sb rv"><h3>Festival and product posts</h3></div><div class="po gr" id="po"></div>
+<div class="sb rv"><h3>Velona product brochure</h3><p>Click or swipe a page to turn it</p></div>
+<div class="bk" id="bk" tabindex="0" role="group" aria-label="Velona brochure, 8 pages. Use the left and right arrow keys to turn pages."><div class="bs" id="bs"></div></div>
+<div class="bc"><button class="btn k" id="bp" type="button" aria-label="Previous page">←</button><span id="bt" aria-live="polite"></span><button class="btn k" id="bn2" type="button" aria-label="Next page">→</button><button class="btn o" id="br" type="button">Read full size</button></div>
+<div class="sb rv"><h3>Print media: flyers and brochures</h3></div><div class="jr pr gr" id="pm"></div></section>
+
+<style>
+.set+.set{margin-top:clamp(52px,6.5vw,104px)}.set>div:first-child{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;justify-content:space-between;margin-bottom:18px}.set p{color:var(--mute)}
+.gr{display:grid;gap:clamp(8px,1vw,14px)}.gr .z{aspect-ratio:1}
+.g7{grid-template-columns:repeat(5,minmax(0,1fr))}.g5,.g8{grid-template-columns:repeat(4,minmax(0,1fr))}.g6{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g9{grid-template-columns:repeat(6,minmax(0,1fr))}.g9 .z:first-child,.g7 .z:first-child,.g5 .z:first-child{grid-column:span 2;grid-row:span 2}.alt .g7 .z:first-child{grid-column:4/span 2;grid-row:1/span 2}
+@media(max-width:760px){.g5,.g6,.g7,.g8,.g9{grid-template-columns:repeat(2,minmax(0,1fr))}.alt .g7 .z:first-child{grid-column:span 2;grid-row:span 2}}
+</style>
+<section id="listings"><div class="hd rv"><h2>Amazon listings</h2><p>Complete image sets for real products. Tap any image to see it full size.</p></div><div id="ls1"></div></section>
+<section id="ai" style="background:var(--up)"><div class="hd rv"><h2>Amazon AI listings</h2><p>Scenes made with AI image generation, then designed into full listing sets.</p></div><div id="ls2"></div></section>
+
+<style>
+#aplus{padding-inline:0;padding-bottom:0}#aplus>.hd{padding-inline:var(--g)}
+.run{position:relative;height:calc(100vh + 135vh)}.stage{position:sticky;top:106px;height:calc(100vh - 106px);padding:14px var(--g) 18px;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:14px;min-height:56px;padding:0 10px 0 20px;background:var(--hot);color:var(--on);border-radius:16px 16px 0 0}.bar i{width:11px;height:11px;border-radius:50%;background:var(--on)}.bar i+i{opacity:.55;margin-left:-7px}.bar i+i+i{opacity:.25}.bar h3{font-size:18px;margin-right:auto}.bar .btn{flex:none;white-space:nowrap;min-height:44px;font-size:14px;padding:0 18px}
+.vp{flex:1;overflow:hidden;background:#ddd;border-radius:0 0 16px 16px}.lp{will-change:transform}.lp img{width:100%;margin-bottom:-1px}
+.cr{position:relative}.cr img{animation:cr calc(var(--n)*2.6s) infinite both;animation-delay:calc(var(--k)*2.6s)}.cr img+img{position:absolute;inset:0;opacity:0}.cr img:first-child{animation:none}
+@keyframes cr{0%{opacity:0}4%,30%{opacity:1}36%,100%{opacity:0}}
+@media(max-width:760px),(prefers-reduced-motion:reduce){.run{height:auto;margin-bottom:28px}.stage{position:static;height:auto;padding-block:0}.lp{transform:none!important}.vp{overflow:hidden}.bar h3{font-size:15px}.bar i{display:none}.bar .btn{padding:0 14px}}
+</style>
+<section id="aplus"><div class="hd rv"><h2>Amazon A+ pages</h2><p>Amazon A+ banners built to join into one continuous page. Keep scrolling to move through each page.</p></div><div id="ap"></div></section>
+
+<section id="product"><div class="hd rv"><h2>Product design</h2><p>Apparel, drinkware and stationery for ABA Merch by Summit Health Services.<br><span class="tag" data-p></span></p></div><div class="mr gr" id="mr"></div></section>
+
+<section id="pack" style="background:var(--up)"><div class="hd rv"><h2>Packaging design</h2><p>Boxes, tubes and labels, from flat artwork to finished pack.</p></div><div class="jr gr" id="p1" style="margin:0"></div>
+<div class="set" style="margin-top:clamp(44px,5vw,80px)"><div class="rv"><h3>Labels, wipes and spice boxes</h3></div><div class="jr gr" id="p2" style="margin:0"></div><div class="jr gr" id="p3"></div><div class="jr gr" id="p4"></div><div class="jr gr" id="p5"></div></div></section>
+
+<style>
+#app{overflow:hidden}.apg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.6vw,44px);align-items:start;padding:10px 0 50px}.apg .z{border-radius:clamp(26px,2.9vw,44px);background:#0a0a0a;border:clamp(6px,.7vw,10px) solid #23271c;aspect-ratio:246/537}.apg div:nth-child(even){margin-top:46px}.apg>div{animation:bob 7s ease-in-out infinite alternate}.apg>div:nth-child(2){animation-delay:-2s}.apg>div:nth-child(3){animation-delay:-4s}.apg>div:nth-child(4){animation-delay:-5.5s}
+@media(max-width:760px){.apg{grid-template-columns:repeat(2,minmax(0,1fr))}.apg div:nth-child(even){margin-top:28px}}
+</style>
+<section id="app"><div class="hd rv"><h2>App design</h2><p>Hocco ice cream ordering app: open, browse, pick a flavour and add it to the cart.</p></div><div class="apg gr" id="ag"></div></section>
+
+<style>
+#web{background:var(--up)}.br{border-radius:16px;overflow:hidden;background:#fff}
+.mr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1vw,14px)}.mr .z{aspect-ratio:1;background:#fff}.mt{background:var(--hot);color:var(--on);border-radius:14px;display:grid;align-content:end;padding:clamp(10px,1.3vw,20px);font-weight:600;font-size:clamp(14px,1.5vw,22px);line-height:1.15;letter-spacing:-.02em}
+@media(max-width:760px){.mr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(8px,1vw,14px)}.mg .em{grid-column:span 5}.mg .z,#wb .z{aspect-ratio:auto}.mg .rt .z img,#wb .z img{height:auto}#wb .z{border-radius:0}.mg .em{height:0;min-height:100%}.mg .em img{object-position:top}.mg .rt{grid-column:span 7;display:grid;gap:inherit;align-content:space-between}.mg .rt .z{background:#fff}@media(max-width:760px){.mg .em,.mg .rt{grid-column:1/-1}.mg .em{height:auto;min-height:0}.mg .em img{height:auto}}
+.w2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(8px,1vw,14px);margin:clamp(8px,1vw,14px) 0}.sw{position:relative;border-radius:16px;overflow:hidden;background:#faf0e8;display:flex;flex-direction:column}.sw>div:last-child{position:relative;flex:1;overflow:hidden;min-height:420px}.sw>div:last-child img{position:absolute;inset:0 0 auto;width:100%;animation:wsc 24s ease-in-out infinite alternate}@keyframes wsc{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-100% + var(--wh,480px)))}}.w2 .bn .z{height:100%;border-radius:0 0 16px 16px;aspect-ratio:1200/949}.w2 .bn{display:flex;flex-direction:column}.sub{margin:clamp(44px,5vw,80px) 0 18px}
+@media(max-width:760px){.w2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="web" style="background:var(--up)"><div class="hd rv"><h2>Web design</h2><p>Store and product websites, with the emailers and banners that lead to them.</p></div><div class="br rv"><div class="bar"><i></i><i></i><i></i><h3>ABA Merch store</h3></div><div class="gr" id="wb"></div></div><p style="margin:0 0 14px"><span class="tag" data-p></span></p>
+<div class="w2"><div class="sw rv"><div class="bar"><i></i><i></i><i></i><h3>Hocco ice cream</h3></div><div id="hw"><img data-s="img/hoccow.webp" alt="Hocco ice cream website, product islands"></div></div><div class="bn"><div class="bar"><i></i><i></i><i></i><h3>Brunch honey</h3></div><div class="gr" id="bn" style="flex:1"></div></div></div>
+<h3 class="sub rv">Emailers and web banners</h3><div class="jr gr" id="wbn" style="margin:0 0 clamp(8px,1vw,14px)"></div><div class="mg gr" id="mg"></div></section>
+
+<section id="aivideo"><div class="hd rv"><h2>AI video</h2><p>Product commercials made with AI-generated footage, edited with type, sound and pacing.</p></div><div class="vs" id="va"></div></section>
+
+<style>
+#video{background:var(--up)}.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,40px)}.vs>div:first-child{grid-column:1/-1}
+.er{position:absolute;left:12px;top:12px;margin:0;padding:6px 12px;background:var(--hot);color:var(--on)!important;border-radius:8px;font-size:14px}.vf{position:relative;border-radius:16px;overflow:hidden;background:#000}.vf video{width:100%;aspect-ratio:16/9}.vf button{position:absolute;left:18px;bottom:18px}.vf.on button{display:none}
+.vs>div:last-child:nth-child(even){grid-column:1/-1}.rl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.4vw,22px)}.rl .vf video{aspect-ratio:9/16;object-fit:cover}.rl .btn{min-height:44px;padding:0 16px;font-size:14px;white-space:nowrap}.rl .vf button{left:10px;bottom:10px}.rl h3{font-size:17px;margin-top:12px}.rl p{color:var(--mute);font-size:14px}@media(max-width:900px){.rl{grid-template-columns:repeat(2,minmax(0,1fr))}}.vs h3{margin-top:16px}.vs p{color:var(--mute)}@media(max-width:760px){.vs{grid-template-columns:minmax(0,1fr)}.vf button{left:10px;bottom:10px;min-height:44px;padding:0 16px;font-size:14px}}
+</style>
+<section id="video"><div class="hd rv"><h2>Motion graphics</h2><p>Book trailers, product explainers and short reels, animated to sound.</p></div><div class="vs" id="vs"></div><h3 class="sub rv">Vertical reels</h3><div class="rl" id="rl"></div></section>
+
+<style>
+.ct{background:var(--hot);color:var(--on)}.ct h2{font-size:clamp(58px,14vw,230px);font-weight:800;line-height:.92;letter-spacing:-.05em}.ce{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:end;margin-top:clamp(30px,4vw,60px)}.ce p{font-size:clamp(16px,1.9vw,26px);font-weight:500;line-height:1.5;overflow-wrap:anywhere}.cd{margin-top:clamp(28px,3vw,44px);padding-top:16px;border-top:2px solid var(--on);font-size:15px;font-weight:500}.ct :focus-visible,.slab :focus-visible{outline-color:var(--on)}
+dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(5,6,3,.96);color:var(--ink)}dialog .in{height:100%;overflow:auto;display:grid;place-items:center;padding:72px 16px 24px}dialog .in img{max-height:calc(100dvh - 110px);border-radius:8px}dialog.tall .in{place-items:start center}dialog.tall .in img{max-height:none;width:min(720px,100%)}dialog .in video{width:min(1280px,100%,calc((100dvh - 110px)*16/9));aspect-ratio:16/9;background:#000;border-radius:10px}dialog .in video.up{width:min(100%,calc((100dvh - 110px)*9/16));aspect-ratio:9/16}dialog.long .in{display:block}dialog.long .in img{max-height:none;width:min(1200px,100%);margin:0 auto -1px;border-radius:0}
+.db{position:fixed;z-index:2;top:12px;left:16px;right:16px;display:flex;gap:8px;align-items:center}.db span{margin-right:auto;font-weight:500;background:var(--bg);padding:4px 12px;border-radius:99px}.db button{width:48px;height:48px;border-radius:50%;background:var(--hot);color:var(--on);font-size:20px;font-weight:700}
+#cu{position:fixed;z-index:15;left:-46px;top:-46px;width:92px;height:92px;border-radius:50%;background:var(--hot);color:var(--on);display:grid;place-items:center;font-weight:600;pointer-events:none;scale:0;transition:scale .22s}#cu.on{scale:1}@media(hover:none),(prefers-reduced-motion:reduce){#cu{display:none}}
+</style>
+<footer id="contact"><section class="ct"><h2>Let's work together</h2><div class="ce"><p>khanushiyafarmanali624@gmail.com<br>+91 90549 70429<br>Makarba, Ahmedabad 380051</p><div class="acts"><a class="btn k" href="https://wa.me/919054970429?text=Hi%20Farman%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20work." target="_blank" rel="noopener">Hire me on WhatsApp</a><button class="btn o" id="cp" type="button">Copy email</button></div></div><p class="cd">Some projects were made as a team.</p></section></footer>
+<div id="cu" aria-hidden="true">View</div>
+<dialog id="dl"><div class="db"><span id="dt"></span><button id="dp" aria-label="Previous">←</button><button id="dn" aria-label="Next">→</button><button id="dx" aria-label="Close">×</button></div><div class="in" id="di"></div></dialog>
+
+<script>
+// Images are split by first letter so each folder stays under GitHub's 100-file upload limit:
+// img1 = a to c, img2 = d to l, img3 = m to z
+const F=new Proxy({},{get:(o,k)=>k.replace(/^img\/(.)/,(m,c)=>(c<='c'?'img1/':c<='l'?'img2/':'img3/')+c)});
+</script>
+<script>
+{
+const HOST=true;
+// Set to false once every client has approved their work being shown.
+const SHOW_PENDING=false;
+const $=i=>document.getElementById(i),all=(q,r=document)=>[...r.querySelectorAll(q)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const I=(k,a='')=>`<img data-s="img/${k}.webp" alt="${a}">`,Z=(k,a,i=0,c='')=>`<button type="button" class="z rv ${c}" style="--i:${i%5}" data-t="${a}">${I(k,a)}</button>`;
+const seq=(k,n)=>Array.from({length:n},(_,i)=>k+(i+1));
+$('wall').innerHTML=[['cart2','furat','v-amygdala','belt1','m28','bed5'],['chair1','ig1','tent3','twine1','mirror3','ig4'],['zyloftm','feeder1','app4','v-prek','derma5','plate1']].map(c=>`<div class="col">${[...c,...c].map(k=>I(k)).join('')}</div>`).join('');
+const PT='<span class="tag" data-p></span>',CT='<span class="tag" data-p="Credit to confirm"></span>',KA='';
+const T=['Logos','Brand identity','Social media','Amazon listings','A+ pages','Product design','Packaging','App design','Web design','AI video','Motion graphics'];$('mq').innerHTML=[...T,...T].map(t=>`<span>${t}</span>`).join('');
+const V=a=>a.map(([k,t,d,c])=>`<div class="rv"><div class="vf">${HOST?`<video controls playsinline preload="metadata" poster="img3/v-${k}.webp" aria-label="${t}"><source src="video/${k}.mp4" type="video/mp4"></video>`:`<video controls playsinline preload="metadata" data-s="vid/${k}.mp4" data-o="img/v-${k}.webp" aria-label="${t}"></video>`}</div><h3>${t}</h3><p>${d}</p>${c}</div>`).join('');
+$('vs').innerHTML=V([['amygdala','How to Train Your Amygdala','Book trailer, 1:01'],['prek','Super-Duper PreK Workbook','Product video, 1:00'],['curious','Curious Me! series','Series promo, 1:03']].map(v=>[...v,PT]).concat([['velona','Velona smart water meter','Product explainer for CIMCON, 1:42',PT],['vibit','VIBit sensor family','Product explainer for MachineAstro, 2:24',PT+' '+CT]]));
+$('rl').innerHTML=V([['remi1','Remi8: meeting notes','Product reel, 0:34',KA+PT],['remi4','Remi8: Memory Bank','Product reel, 0:25',KA+PT],['remi2','Remi8: customer review','Product reel, 0:28',KA+PT],['myth','Myth Buster: energy bills','MachineAstro reel, 1:01',PT+' '+CT],['fact','Fact check: vibration','MachineAstro reel, 1:32',PT+' '+CT]]);
+$('va').innerHTML=V([['vanta','VANTA STRIDE','Sneaker concept ad, 0:32',KA],['saanjh','SAANJH','Attar concept ad, 0:34',KA],['lipstick','Lipstick commercial','Beauty concept ad, 0:35',KA],['necklace','Emerald jewellery','Product film, 1:03',KA],['shampoo','Nourishing Shampoo','Product ad, 0:46',CT],['rozhan','Rozhan Turmeric Powder','Gujarati product ad, 0:32',KA+PT]]);
+const S=a=>a.map(([k,n,t,d,q],j)=>`<div class="set ${j%2?'alt':''}"><div class="rv"><h3>${t}</h3><p>${d} ${q?CT:''}</p></div><div class="gr g${n}">${seq(k,n).map((x,i)=>Z(x,`${t}, image ${i+1}`,i)).join('')}</div></div>`).join('');
+$('ls1').innerHTML=S([['tent',8,'Pop-up camping tent','Rain, bugs, carrying and size, answered in order',1],['cart',9,'Folding trolley cart','Capacity first, then wheels, handle and fold',1],['feeder',7,'Automatic pet feeder','Calm greys that keep eyes on the pets'],['chair',7,'Reclining camping chair','Backrest angles drawn into one frame'],['bed',8,'Raised airbed','Inflation, capacity and comfort'],['mirror',8,'Vanity mirror with lights','Light modes compared on one face',1],['case',7,'iPhone 16 Plus case','Product renders with one message each']]);
+$('ls2').innerHTML=S([['belt',7,'Dog car seat belt','One dog carries the story',1],['bagasse',7,'Compostable plates','From sugarcane to compost',1],['plate',7,'Paper plates, 500 pack','Party scenes in one palette'],['twine',7,'Cotton kitchen twine','Texture up close, uses at a glance',1]]);
+const AP=[['aseat','Family toilet seat',['3.1','3.2','3.3']],['afeed','2-in-1 pet feeder',['3.1','3.2'],1],['arack','Expandable dish rack',['3.1','3.2','3.3']]];
+$('ap').innerHTML=AP.map(([k,t,c,q],j)=>`<div class="run"><div class="stage"><div class="bar"><i></i><i></i><i></i><h3>${t}${q&&SHOW_PENDING?' (credit to confirm)':''}</h3><button type="button" class="btn k" data-ap="${j}">Open full page</button></div><div class="vp"><div class="lp">${I(k+'01',t+' A+ banner')}${I(k+'02',t+' A+ banner')}<div class="cr" style="--n:${c.length}">${I(k+'03',t+' A+ banner')}${c.map((x,i)=>I(k+x,t+' A+ banner').replace('<img','<img style="--k:'+i+'"')).join('')}</div>${['04','05','06'].map(x=>I(k+x,t+' A+ banner')).join('')}</div></div></div></div>`).join('');
+$('fps').innerHTML=seq('ig',6).map((k,i)=>`<div class="fp f${i+1}">${I(k)}</div>`).join('');
+$('derma').innerHTML=[1,2,3,4,5].map((n,i)=>Z('derma'+n,'Dermatouch carousel, slide '+n,i)).join('');
+$('soc').innerHTML=Z('zyloftm','Zyloft mobile banner',0)+Z('airpods','AirPods Pro social post',1)+Z('kabeer','Kabeer Auto Glass social post',2);
+const J=(k,a,q,i=0)=>Z(k,a,i).replace('style="','style="--r:'+q+';');
+$('lo').innerHTML=Z('furat','Furat logo')+Z('rg','R.G. Shoes logo',1)+Z('raymon','The Raymon logo',2);
+$('bi').innerHTML=J('fb1','Furat visiting cards',1.64)+J('fb2','Furat letterhead and envelope',1.61,1)+J('rgc','R.G. Shoes visiting card',1.577,2);
+$('bi2').innerHTML=J('fb3','Furat shop sign',5.05)+J('rgl','R.G. Shoes letterhead',1.574,1);
+$('po').innerHTML=[['ks3','Taazzuq Republic Day post'],['ks9','Tomezza Children\'s Day post'],['ks1','Tazuq Diwali post'],['ks8','Tomezza Christmas post'],['ks10','Yummatic honey post'],['ks5','Janitor Republic Day post'],['ks12','Yummatic Diwali post'],['ks13','Yummatic fennel honey post'],['ks7','Janitor Radius Diwali post'],['ks2','Taazzuq National Youth Day post'],['ks4','Janitor 26 January post'],['ks6','Janitor World Cancer Day post']].map(([k,a],i)=>Z(k,a+'',i)).join('');
+$('wbn').innerHTML=J('dermaban','Dermatouch SPF lip balm web banner',2.927);
+$('pm').innerHTML=[['kp5','Goldensol brochure',1.5],['kp1','Solstice flyer',.704],['kp2','Tomezza flyer',.678],['kp3','Solstice product range',.704],['kp4','Solazta flyer',.631]].map(([k,a,q],i)=>J(k,a+'',q,i)).join('');
+$('p1').innerHTML=J('burger','Burger box',1.544)+J('furat-pack','Furat tube and box',1.426,1);
+$('p2').innerHTML=J('kb','Rozhan kasuri methi boxes',2.207)+J('kw','Mistpoffer wet wipes',1.215,1);
+$('p3').innerHTML=J('kl1','Tomezza ketchup label',2.503)+J('kl2','Yummatic honey label',3.78,1);
+$('p4').innerHTML=J('kl3','Yummatic dark honey label',3.779)+J('kg1','Gentle A Plus Pro label',2.091,1);
+$('p5').innerHTML=J('kg2','Gentle LBW label',2.109)+J('kg3','Gentle label',2.158,1);
+$('ag').innerHTML=['Splash screen','Categories','Home','Product page'].map((t,i)=>`<div>${Z('app'+(i+1),'Hocco app, '+t.toLowerCase(),i)}</div>`).join('');
+$('bn').innerHTML=Z('brunch','Brunch honey website design');
+$('wb').innerHTML=Z('aba-web','ABA Merch store homepage').replace(' rv','');
+$('mr').innerHTML=seq('m',29).map((k,i)=>Z(k,'ABA Merch product '+(i+1),i)).join('')+'<div class="mt rv">29 designs, one identity</div>';
+$('mg').innerHTML=Z('email-full','VSDent product emailer',0,'em')+`<div class="rt">${Z('email-wide','VSDent web banner',1)+Z('zyloft','Zyloft web banner',2)}<div class="jr gr" style="margin:0">${J('email-s','VSDent mobile banner',1.255,3)+J('email-sq','VSDent square ad',1.0,4)}</div></div>`;
+all('[data-p]').forEach(e=>SHOW_PENDING?e.textContent=e.dataset.p||'Client permission pending':e.remove());
+// images and videos are stored in F and filled in as they come near the screen
+const put=e=>{const k=e.dataset.s;if(!k)return;e.removeAttribute('data-s');if(!k.endsWith('mp4')){e.src=F[k];return}
+ e.poster=F[e.dataset.o];const d=F[k],t=atob(d.split(',')[1]),u=new Uint8Array(t.length);for(let i=0;i<t.length;i++)u[i]=t.charCodeAt(i);e.addEventListener('error',()=>{if(e.src!==d)e.src=d});e.src=URL.createObjectURL(new Blob([u],{type:'video/mp4'}))};
+const near=new IntersectionObserver(r=>r.forEach(x=>{if(x.isIntersecting){put(x.target);near.unobserve(x.target)}}),{rootMargin:'1600px 600px'});all('[data-s]').forEach(e=>near.observe(e));
+const show=new IntersectionObserver(r=>r.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');show.unobserve(x.target)}}),{rootMargin:'0px 0px -6% 0px'});all('.rv').forEach(e=>show.observe(e));
+all('.vf video').forEach(v=>{v.addEventListener('play',()=>all('video').forEach(o=>o!==v&&o.pause()));
+ const bad=()=>{if(v.parentNode.querySelector('.er'))return;const e=document.createElement('p');e.className='er';e.textContent='Video could not load here (code '+(v.error?v.error.code:'source')+')';v.after(e)};
+ if(HOST)v.lastElementChild.addEventListener('error',bad);else v.addEventListener('error',()=>{if(v.src.startsWith('data:'))bad()})});
+// page scroll drives the landing pages
+const runs=all('.run').map(r=>[r,r.querySelector('.vp'),r.querySelector('.lp')]),small=matchMedia('(max-width:760px)');let q=0;
+const links=all('#n2 a'),secs=links.map(a=>document.querySelector(a.hash));let cur;
+const tick=()=>{q=0;const H=innerHeight;$('pb').style.transform=`scaleX(${scrollY/Math.max(1,document.body.scrollHeight-H)})`;
+ if(!small.matches&&!calm)runs.forEach(([r,v,l])=>{const b=r.getBoundingClientRect();if(b.top>H||b.bottom<0)return;const p=Math.min(1,Math.max(0,(106-b.top)/(b.height-H+106)));l.style.transform=`translateY(${-p*Math.max(0,l.offsetHeight-v.clientHeight)}px)`});
+ let c=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<H*.4)c=i});if(c!==cur){cur=c;links.forEach((a,i)=>a.classList.toggle('on',i===c));if(c>=0){const a=links[c],n=$('n2');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:calm?'auto':'smooth'})}}};
+const ask=()=>{if(!q)q=requestAnimationFrame(tick)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);tick();
+new ResizeObserver(e=>['feed','hw'].forEach(k=>$(k).style.setProperty(k==='feed'?'--fh':'--wh',$(k).clientHeight+'px'))).observe($('feed'));
+// full-size viewer
+let G=[],gi=0;const dl=$('dl');
+const src=e=>{const m=e.querySelector('img');return m.dataset.s?F[m.dataset.s]:m.src};
+const at=n=>{gi=(n+G.length)%G.length;$('di').replaceChildren(Object.assign(new Image(),{src:src(G[gi]),alt:G[gi].dataset.t}));$('dt').textContent=G[gi].dataset.t;const m=$('di').firstChild;m.decode().catch(()=>{}).then(()=>{dl.classList.toggle('tall',m.naturalHeight>m.naturalWidth*1.8);$('di').scrollTop=0})};
+const open=l=>{dl.classList.toggle('long',l);$('dp').hidden=$('dn').hidden=l;$('cu').classList.remove('on');dl.showModal()};
+document.addEventListener('click',e=>{const z=e.target.closest('.z'),a=e.target.closest('[data-ap]');
+ if(z){G=all('.z',z.closest('#mg,#ag')||z.closest('.gr'));at(G.indexOf(z));open(false);$('dp').hidden=$('dn').hidden=G.length<2}
+ if(a){const [k,t,c]=AP[a.dataset.ap];$('di').replaceChildren(...['01','02','03',...c,'04','05','06'].map(x=>Object.assign(new Image(),{src:F[`img/${k+x}.webp`],alt:t})));$('dt').textContent=t;open(true);$('di').scrollTop=0}});
+$('dp').onclick=()=>at(gi-1);$('dn').onclick=()=>at(gi+1);$('dx').onclick=()=>dl.close();$('di').onclick=e=>{if(e.target===$('di'))dl.close()};
+dl.addEventListener('close',()=>$('di').replaceChildren());
+dl.addEventListener('keydown',e=>{if(!dl.classList.contains('long')){if(e.key==='ArrowLeft')at(gi-1);if(e.key==='ArrowRight')at(gi+1)}});
+const cu=$('cu');addEventListener('pointermove',e=>{cu.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;cu.classList.toggle('on',e.pointerType==='mouse'&&!dl.open&&!!e.target.closest('.z'))},{passive:true});
+// brochure that turns like a book: two pages a sheet, or one page a sheet on phones
+{const bk=$('bk'),bs=$('bs'),one=matchMedia('(max-width:760px)'),N=8;let at2=0,L2=[],seen2=false,moved=false,x0=0;
+ const pg=i=>`<div>${i&&i<=N?I('br'+i,'Velona brochure, page '+i):''}</div>`;
+ const page=()=>one.matches?at2+1:at2*2;
+ const draw=()=>{const n=L2.length,last=one.matches?n-1:n;at2=Math.max(0,Math.min(last,at2));L2.forEach((l,i)=>{const f=i<at2;l.classList.toggle('f',f);l.style.setProperty('--z',(f?i:n-i)+'px')});
+  bs.style.transform=one.matches?'':`translateX(${at2===0?-25:at2===n?25:0}%)`;
+  $('bt').textContent=one.matches?`Page ${at2+1} of ${N}`:at2===0?'Cover':at2===n?'Back cover':`Pages ${at2*2}–${at2*2+1} of ${N}`;$('bp').disabled=at2===0;$('bn2').disabled=at2===last};
+ const make=p=>{bk.classList.toggle('one',one.matches);bs.innerHTML=one.matches?seq('',N).map(i=>`<div class="lf">${pg(+i)}${pg(0)}</div>`).join(''):[1,3,5,7].map(i=>`<div class="lf">${pg(i)}${pg(i+1)}</div>`).join('');L2=all('.lf',bs);at2=one.matches?Math.max(0,p-1):Math.floor(p/2);if(seen2)all('[data-s]',bs).forEach(put);draw()};
+ const turn=d=>{seen2=true;all('[data-s]',bs).forEach(put);at2+=d;draw()};
+ make(1);if(!one.matches){at2=0;draw()}one.addEventListener('change',()=>make(one.matches?at2*2:at2+1));
+ $('bp').onclick=()=>turn(-1);$('bn2').onclick=()=>turn(1);
+ bk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}});
+ bk.addEventListener('pointerdown',e=>{x0=e.clientX;moved=false});bk.addEventListener('pointerup',e=>{const d=e.clientX-x0;if(Math.abs(d)>36){moved=true;turn(d<0?1:-1)}});
+ bk.addEventListener('click',e=>{if(moved){moved=false;return}const b=bk.getBoundingClientRect(),right=e.clientX>b.left+b.width*(one.matches?.3:.5);turn(!one.matches&&at2===0?1:!one.matches&&at2===L2.length?-1:right?1:-1)});
+ $('br').onclick=()=>{$('di').replaceChildren(...seq('',N).map(i=>Object.assign(new Image(),{src:F[`img/br${i}.webp`],alt:'Velona brochure, page '+i})));$('dt').textContent='Velona brochure';dl.classList.remove('tall');open(true);$('di').scrollTop=0};
+ new IntersectionObserver((r,o)=>r.forEach(x=>{if(x.isIntersecting){seen2=true;all('[data-s]',bs).forEach(put);o.disconnect()}}),{rootMargin:'1400px'}).observe(bk);
+ new IntersectionObserver((r,o)=>r.forEach(x=>{if(x.isIntersecting){o.disconnect();if(!calm&&!one.matches)setTimeout(()=>{if(at2===0)turn(1)},700)}}),{threshold:.7}).observe(bk);}
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText('khanushiyafarmanali624@gmail.com');$('cp').textContent='Email copied'}catch(_){$('cp').textContent='Copy it from above'}};
+}
+</script>
+</body>
+</html>
